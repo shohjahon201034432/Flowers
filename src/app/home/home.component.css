@@ -1,0 +1,524 @@
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    overflow: hidden;
+    background: url('https://images.ctfassets.net/ztm44xofsurz/32XdybkOKe4BA8xy5ecoeg/ce4a5aa80274002c338098b733283116/0868_PF_Summer25-Site_Summer_SWAG_Flip_v2.jpg?w=1920&fm=webp&q=70') center/cover no-repeat;
+    width: 100%;
+    max-width: 1700px;
+    height: 60vh;
+    min-height: 400px;
+    border-top: 3px solid #333;
+    margin: 0 auto 4rem auto;
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: #f6f6f6;
+    padding: 2rem;
+    font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+    width: min(90%, 600px);
+}
+
+.box h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: #b30059;
+}
+
+.box p {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: #444;
+}
+
+.box button {
+    padding: 0.8rem 1.5rem;
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+    background-color: #b30059;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.box button:hover {
+    background-color: #8e0047;
+}
+
+.h2out {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    color: #2c2c2c;
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.boxes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem 2rem 4rem;
+    margin-bottom: 2rem;
+}
+
+.b {
+    flex: 1 1 250px;
+    max-width: 300px;
+}
+
+.b img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.b p {
+    font-family: 'Playfair Display', serif;
+    color: #444;
+    margin-top: 0.75rem;
+    font-size: clamp(0.9rem, 1.8vw, 1rem);
+    width: 100%;
+}
+
+.sale-price {
+    color: red;
+    font-weight: bold;
+}
+
+.original-price {
+    text-decoration: line-through;
+    margin: 0;
+}
+
+.boxes button {
+    padding: 0.75rem 1.2rem;
+    font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    background-color: #b30059;
+    color: #fff;
+    border: none;
+    border-radius: 17px;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.boxes button:hover {
+    background-color: #8e0047;
+}
+
+.birthday {
+    width: 100%;
+    max-width: 1700px;
+    min-height: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 2rem auto;
+}
+
+.birthday img {
+    width: 100%;
+    max-width: 50%;
+    height: auto;
+    min-height: 300px;
+    object-fit: cover;
+}
+
+.birthday .txt {
+    width: 100%;
+    max-width: 50%;
+    background-color: #f6f6f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+.birthday .txt h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    color: #b30059;
+}
+
+.birthday .txt p {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: #444;
+    text-align: center;
+}
+
+.birthday .txt button {
+    padding: 0.8rem 1.5rem;
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+    background-color: #b30059;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.birthday .txt button:hover {
+    background-color: #8e0047;
+}
+
+.sph2 {
+    font-family: 'Great Vibes', 'Playfair Display', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    color: #2c2c2c;
+    text-align: center;
+    margin: 4rem 0 2rem;
+}
+
+.special {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem 2rem 2rem;
+}
+
+.special .box1 {
+    flex: 1 1 250px;
+    max-width: 280px;
+    background-color: #f6f6f6;
+    border-radius: 0 0 12px 12px;
+}
+
+.special .box1 img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+
+.special .box1 p {
+    font-family: 'Great Vibes', 'Dancing Script', 'Playfair Display', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #444;
+    margin-top: 0.75rem;
+    font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+    width: 100%;
+    text-align: center;
+    padding: 0 1rem 1rem;
+}
+
+.special .box1:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+.boxes .b:hover {
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+.mother {
+    background: url('https://images.ctfassets.net/ztm44xofsurz/24cNBKLBsgyDagMeXibj3K/6527963a00a60ba9710b3bc0178f64fb/1010_PF_Summer25-Site_GrandparentsDay_Hero.jpg?w=1920&fm=webp&q=70') center/cover no-repeat;
+    width: 100%;
+    max-width: 1700px;
+    height: 50vh;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    margin: 2rem auto;
+}
+
+.mother .txt {
+    width: min(90%, 600px);
+    background-color: #f6f6f6;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem;
+    font-size: clamp(1.1rem, 2vw, 1.3rem);
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+.mother .txt h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+    color: #b30059;
+}
+
+.mother .txt p {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(0.9rem, 1.8vw, 1rem);
+    color: #444;
+}
+
+.mother .txt button {
+    padding: 0.75rem 1.5rem;
+    font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    background-color: #b30059;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.mother .txt button:hover {
+    background-color: #8e0047;
+}
+
+#btn2 {
+    padding: 0.75rem 1.2rem;
+    font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    background-color: #b30059;
+    color: #fff;
+    border: none;
+    border-radius: 17px;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+#btn2:hover {
+    background-color: #8e0047;
+}
+
+footer {
+    background-color: #2c2c2c;
+    color: #fff;
+    padding: 2.5rem 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2rem;
+    font-family: 'Playfair Display', serif;
+}
+
+.footer-section {
+    flex: 1 1 250px;
+    max-width: 350px;
+    padding: 1rem;
+}
+
+.footer-section h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(1.5rem, 3vw, 1.75rem);
+    color: #b30059;
+    margin-bottom: 1rem;
+}
+
+.footer-section p,
+.footer-section a {
+    font-size: clamp(0.9rem, 1.5vw, 1rem);
+    color: #ddd;
+    margin: 0.5rem 0;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: #b30059;
+    transition: color 0.3s ease;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.6rem;
+    font-size: clamp(0.9rem, 1.5vw, 1rem);
+    border: none;
+    border-radius: 5px;
+    font-family: 'Playfair Display', serif;
+    background-color: #f6f6f6;
+    color: #444;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.contact-form button {
+    padding: 0.75rem 1.2rem;
+    font-size: clamp(0.9rem, 1.5vw, 1rem);
+    background-color: #b30059;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #8e0047;
+}
+
+.footer-bottom {
+    background-color: #1a1a1a;
+    text-align: center;
+    padding: 1rem 0;
+    font-size: clamp(0.8rem, 1.2vw, 0.9rem);
+    color: #ddd;
+    font-family: 'Playfair Display', serif;
+    width: 100%;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 1024px) {
+    .main {
+        height: 50vh;
+        min-height: 350px;
+    }
+
+    .box {
+        width: min(90%, 500px);
+        padding: 1.5rem;
+    }
+
+    .boxes {
+        padding: 1rem;
+    }
+
+    .boxes button,
+    #btn2 {
+        position: static;
+        margin: 1rem auto;
+    }
+
+    .birthday {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .birthday img,
+    .birthday .txt {
+        max-width: 100%;
+        width: 100%;
+        min-height: 250px;
+    }
+
+    .special {
+        gap: 1.5rem;
+    }
+
+    .mother {
+        height: 40vh;
+        min-height: 300px;
+    }
+
+    .mother .txt {
+        width: min(90%, 500px);
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .main {
+        height: 40vh;
+        min-height: 300px;
+    }
+
+    .box {
+        width: 90%;
+        padding: 1rem;
+    }
+
+    .boxes {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .b {
+        max-width: 100%;
+    }
+
+    .birthday {
+        margin: 1rem auto;
+    }
+
+    .birthday img {
+        min-height: 200px;
+    }
+
+    .special {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .special .box1 {
+        max-width: 100%;
+    }
+
+    .mother {
+        height: auto;
+        padding: 1rem;
+    }
+
+    .mother .txt {
+        width: 100%;
+        margin: 0;
+        padding: 1rem;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .footer-section {
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 1440px) {
+    .main {
+        height: 70vh;
+    }
+
+    .box {
+        width: min(45%, 700px);
+    }
+
+    .boxes {
+        gap: 1.5rem;
+    }
+
+    .b {
+        max-width: 350px;
+    }
+
+    .birthday img,
+    .birthday .txt {
+        max-width: 50%;
+    }
+
+    .special .box1 {
+        max-width: 300px;
+    }
+
+    .mother {
+        height: 60vh;
+    }
+
+    .mother .txt {
+        width: min(45%, 700px);
+    }
+}
